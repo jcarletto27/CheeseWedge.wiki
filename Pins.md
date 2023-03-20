@@ -1,4 +1,4 @@
-# Default Pinouts for CheeseWedge are:
+# Default Pinouts for CheeseWedge
 
 ### Pico W default SPI for PN532
 ```
